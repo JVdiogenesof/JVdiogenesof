@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">João Victor and I'm a Front-End Developer, from Fortaleza, Brazil</p>
+<p align="left">My name is João Victor and I'm a Front-End Developer, from Fortaleza, Brazil</p>
 
 ###
 
